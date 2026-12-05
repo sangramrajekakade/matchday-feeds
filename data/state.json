@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-11-14": 1794647788.2626798,
 "2026-11-15": 1794736051.1002696,
 "2026-11-16": 1794823454.8955252,
 "2026-11-17": 1794913194.0723817,
@@ -19,7 +18,8 @@
 "2026-11-30": 1796040390.0693803,
 "2026-12-02": 1796154450.85794,
 "2026-12-03": 1796259398.7049065,
-"2026-12-04": 1796354976.087939
+"2026-12-04": 1796354976.087939,
+"2026-12-05": 1796468611.5152647
 },
 "news": {},
 "news_v2": {
@@ -28,7 +28,6 @@
 "news:038e474fe2546b54": 1794773323.2328966,
 "news:04201303e6fe8596": 1795775552.291332,
 "news:0451c5b6bf02e17b": 1795146725.2095747,
-"news:046a5702b2f1f788": 1794645434.953822,
 "news:0508952d846a91a4": 1796054289.0941422,
 "news:05f7670f3048810b": 1795067876.3889065,
 "news:07958267beb4320b": 1796107062.3317163,
@@ -64,7 +63,6 @@
 "news:289f06a92ebef369": 1795583677.6771429,
 "news:2abc6989aff7e579": 1796183938.5394766,
 "news:2b16d1895a6ec111": 1795938615.6509356,
-"news:2b4fd89b33ef82c6": 1794645432.1931229,
 "news:2b87123f7db0b101": 1795208139.078833,
 "news:2bac3ae511b53f99": 1795832958.7350118,
 "news:2bf7eeee4d02e1d8": 1794877058.4127338,
@@ -130,7 +128,6 @@
 "news:64dec76936709454": 1796360303.497257,
 "news:651b75d0b75a8736": 1795046034.5903087,
 "news:66b0ef57758a711c": 1795717235.603559,
-"news:699f6f05e83b8e10": 1794645433.5479872,
 "news:6aaf1d75e18f3752": 1795046037.7817366,
 "news:6ed9937abbca68eb": 1794991943.2791238,
 "news:6fbcdb3aadd76205": 1795253624.8094897,
@@ -247,7 +244,6 @@
 "news:eafd02acb1d9882c": 1795651175.6264672,
 "news:ebe275bc4f13ab64": 1795102369.0435925,
 "news:ebe440d60260cf0c": 1794939149.6847162,
-"news:edc07cd8e729fb2f": 1794645430.6910312,
 "news:f02d5b3d7944089b": 1795622095.2749038,
 "news:f118af978c865f3c": 1794670488.5625582,
 "news:f1b7ca728dc8b167": 1795314591.8628743,
@@ -318,7 +314,6 @@
 "news:t:culture defence fernandes  pochettinos priorities at man utd": 1795102373.203534,
 "news:t:danny kelly obituary": 1794939154.3794036,
 "news:t:david squires on  pochettino flying into a storm at manchester united here we go": 1795521630.98083,
-"news:t:de la fuente feels the strain as lamine yamal club v country debate rages in spa": 1794645433.54799,
 "news:t:derby day arrives as liverpool find belief again with iraola": 1795938617.3563771,
 "news:t:devlin nets winner as ni top nations league group": 1794701089.6575189,
 "news:t:did brilliant maddison mean to score direct from corner": 1796011572.4380116,
@@ -436,10 +431,8 @@
 "news:t:pitch perimeters under review after vigar death": 1794753359.0759907,
 "news:t:pochettino id tell guardiola to take it if hes offered us coaching job": 1794877055.037816,
 "news:t:pochettino leads man utd fury at yoro red card ruling": 1795560007.3455405,
-"news:t:pochettino to manchester united latest wsl and nations league buildup  matchday ": 1794645434.9538252,
 "news:t:pochettinos first session leaked on drone footage nations league draw premier le": 1795177866.408266,
 "news:t:pocognoli wants patience but scotland dont have time says robertson": 1794877053.1003873,
-"news:t:portugal did the extraordinary with cristiano ronaldo can they do it without him": 1794645430.6910357,
 "news:t:premier league 10 things to look out for this weekend": 1795146723.6386213,
 "news:t:premier league clubs to cover legal costs if man city sponsors sue": 1795102369.0435967,
 "news:t:premier league news moyes demands more from grealish iraola wary of united threa": 1795226318.7941427,
@@ -456,7 +449,6 @@
 "news:t:robins aims for the stars as stoke dream of premier league return": 1795342300.648373,
 "news:t:saudi arabias pif looking to sell 25 of newcastle through share issue": 1795622099.0378582,
 "news:t:shevchenko accuses mudryk camp of baseless slander": 1795128858.9860077,
-"news:t:six goals to go  will mcginn catch dalglish  law": 1794645432.1931264,
 "news:t:socceroos future looks bright as australia stun argentina in u17 world cup": 1795146725.2095768,
 "news:t:southampton win spygate showdown and cambridge savage posh  football weekly  vid": 1796107067.1318738,
 "news:t:spain test will reveal if tuchel and england have learned world cup lessons": 1794687955.155225,
@@ -514,6 +506,7 @@
 "560654": 1795949494.5540245,
 "560662": 1796354976.0879335,
 "560670": 1796259398.704901,
+"560676": 1796468611.5152586,
 "564753": 1795431923.8209672,
 "564759": 1795862735.5500078,
 "564855": 1796154450.8579342,
@@ -523,7 +516,6 @@
 "575406": 1795692130.705295
 },
 "qotd": {
-"2026-11-14": 1794647792.7926152,
 "2026-11-15": 1794736055.475819,
 "2026-11-16": 1794823459.3193924,
 "2026-11-17": 1794913199.1013136,
@@ -542,7 +534,8 @@
 "2026-11-30": 1796040394.9489772,
 "2026-12-02": 1796154455.3542871,
 "2026-12-03": 1796259405.9298763,
-"2026-12-04": 1796354980.545909
+"2026-12-04": 1796354980.545909,
+"2026-12-05": 1796468615.9657226
 },
 "qotd_used": [
 23,
@@ -564,10 +557,10 @@
 2,
 12,
 26,
-25
+25,
+8
 ],
 "quiz": {
-"2026-11-14": 1794647791.2229717,
 "2026-11-15": 1794736054.0101423,
 "2026-11-16": 1794823457.8210535,
 "2026-11-17": 1794913197.6027303,
@@ -586,7 +579,8 @@
 "2026-11-30": 1796040392.9242895,
 "2026-12-02": 1796154453.9356298,
 "2026-12-03": 1796259404.3077734,
-"2026-12-04": 1796354979.098782
+"2026-12-04": 1796354979.098782,
+"2026-12-05": 1796468614.4945197
 },
 "quiz_used": [
 48,
@@ -608,7 +602,8 @@
 55,
 46,
 58,
-50
+50,
+29
 ],
 "reminder": {
 "558518": 1795891246.5461907,
