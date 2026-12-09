@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-11-18": 1794997978.1706667,
 "2026-11-19": 1795084768.9788847,
 "2026-11-20": 1795170067.517929,
 "2026-11-21": 1795255511.907756,
@@ -19,7 +18,8 @@
 "2026-12-05": 1796468611.5152647,
 "2026-12-06": 1796553912.9078102,
 "2026-12-07": 1796644614.78791,
-"2026-12-08": 1796736949.487529
+"2026-12-08": 1796736949.487529,
+"2026-12-09": 1796829596.292282
 },
 "news": {},
 "news_v2": {
@@ -128,7 +128,6 @@
 "news:65fd2fe361d18acf": 1796473563.1771262,
 "news:66b0ef57758a711c": 1795717235.603559,
 "news:6aaf1d75e18f3752": 1795046037.7817366,
-"news:6ed9937abbca68eb": 1794991943.2791238,
 "news:6fbcdb3aadd76205": 1795253624.8094897,
 "news:717d7b81d6598946": 1796421373.8125799,
 "news:729fd32c6f0579ee": 1795177867.9159746,
@@ -181,7 +180,6 @@
 "news:a8b64a26a57a0eec": 1795390111.0237672,
 "news:a8d22a44d0b8292c": 1795299380.525243,
 "news:aa21bedbdb0100dc": 1795046039.552338,
-"news:ac52571effa2d10e": 1794991940.0954857,
 "news:accec181f4126cc3": 1796107065.2260492,
 "news:ae6b1b6bc418bd72": 1796392765.358193,
 "news:aed9e8ec4ba3adfc": 1796767237.100806,
@@ -214,7 +212,6 @@
 "news:cf01f62c000146e7": 1795583679.2583265,
 "news:d0bfc014980308d8": 1796553751.5961506,
 "news:d10b89f7510d3f4d": 1795583674.3705556,
-"news:d2aabe26e903a52f": 1794991941.5558915,
 "news:d3d5238f9564bf88": 1796687822.7949889,
 "news:d5567dedf0365c69": 1795314593.4697914,
 "news:d5da4cc7f0a3de50": 1795299382.1865287,
@@ -248,7 +245,6 @@
 "news:f7dfa398e0a4d122": 1795970659.352364,
 "news:fad2397f1261916a": 1796473558.5105436,
 "news:fcb73782120148ba": 1795775550.8944206,
-"news:fda09df5470f0c37": 1794991938.6192677,
 "news:fe3a25c7f9250db3": 1796054284.6402187,
 "news:ffd170c6286c3f68": 1795226322.5677435,
 "news:t:109yearold sirius win swedish title for first time on dramatic final day": 1795993174.3521583,
@@ -356,7 +352,6 @@
 "news:t:ipswich town v aston villa premier league  live": 1795891258.036683,
 "news:t:its painful for me pochettino criticises yoro red card in anfield humiliation": 1795406155.2747235,
 "news:t:its quite clear  maresca believes haaland goal should have stood": 1795280803.4916844,
-"news:t:jack grealish recalls a golden age of mavericks  but football has moved on": 1794991941.555894,
 "news:t:james maddison scores direct from corner as tottenham win at 10man sunderland": 1795970659.3523674,
 "news:t:jeers injuries and doubters  whites journey back to the top": 1795253623.1993217,
 "news:t:jos mourinho claims 2018 title should go to his manchester united side after cit": 1796767235.4861593,
@@ -384,7 +379,6 @@
 "news:t:manchester united v brentford buildup premier league news and more  matchday liv": 1795862910.1366527,
 "news:t:manchester united v rb leipzig aston villa v psg and more champions league  live": 1796767238.6594207,
 "news:t:manchester uniteds infamous 1974 relegation is a warning from history": 1795046037.781739,
-"news:t:manchester wont always be blue  pochettino": 1794991943.2791266,
 "news:t:martinez secures inter win against stuttgart": 1795651175.6264708,
 "news:t:massive for both  saints and boro revisit spygate rivalry": 1795775549.2957828,
 "news:t:matildas keeper reveals head traumainduced neurological disorder almost ended ca": 1795583679.25833,
@@ -411,7 +405,6 @@
 "news:t:one game from brazil  can republic of ireland reach world cup": 1796473558.5105472,
 "news:t:oneill confident ni will qualify for euro 2028": 1796473560.1037126,
 "news:t:osimhen keen on man utd move  saturdays gossip": 1795208141.338039,
-"news:t:overlap underlap or sit back how premier league teams use their fullbacks": 1794991938.6192725,
 "news:t:oxford beat spurs u21s to seal efl trophy progress": 1795560002.614886,
 "news:t:palace  sunderland eye richarlison  tuesdays gossip": 1796107062.3317194,
 "news:t:pass pass slow slow  man citys slick machine grinding to a halt": 1795583674.3705587,
@@ -439,7 +432,6 @@
 "news:t:spurs deny man city top spot with statement win": 1795370285.2829983,
 "news:t:stoke and birmingham proving you shouldnt judge a book by its cover": 1795177864.8277185,
 "news:t:sweden or serbia england learn euro 2028 qualifying opponents": 1796583784.664048,
-"news:t:swing when youre winning biggest leaps across fifas football rankings  the knowl": 1794991940.0954885,
 "news:t:the chelsea loanee turning heads and championship defenders at 17": 1795253624.809492,
 "news:t:the detail behind the deception in man city sham deals  over 958 pages": 1796583783.1564229,
 "news:t:the no pros  the efl managers bucking the trend": 1796638547.7253678,
@@ -499,10 +491,10 @@
 "575395": 1795524657.202691,
 "575398": 1795606659.363368,
 "575406": 1795692130.705295,
-"575413": 1796736949.4875228
+"575413": 1796736949.4875228,
+"575419": 1796829596.2922714
 },
 "qotd": {
-"2026-11-18": 1794997982.6172042,
 "2026-11-19": 1795084773.0852668,
 "2026-11-20": 1795170071.7460537,
 "2026-11-21": 1795255517.0021248,
@@ -521,7 +513,8 @@
 "2026-12-05": 1796468615.9657226,
 "2026-12-06": 1796553919.6309962,
 "2026-12-07": 1796644619.3330207,
-"2026-12-08": 1796736954.119723
+"2026-12-08": 1796736954.119723,
+"2026-12-09": 1796829603.119358
 },
 "qotd_used": [
 23,
@@ -547,10 +540,10 @@
 8,
 7,
 10,
-4
+4,
+13
 ],
 "quiz": {
-"2026-11-18": 1794997981.0832717,
 "2026-11-19": 1795084771.7575839,
 "2026-11-20": 1795170070.3580601,
 "2026-11-21": 1795255515.5477436,
@@ -569,7 +562,8 @@
 "2026-12-05": 1796468614.4945197,
 "2026-12-06": 1796553918.1976128,
 "2026-12-07": 1796644617.7258925,
-"2026-12-08": 1796736952.590429
+"2026-12-08": 1796736952.590429,
+"2026-12-09": 1796829599.1295774
 },
 "quiz_used": [
 48,
@@ -595,7 +589,8 @@
 29,
 23,
 35,
-28
+28,
+1
 ],
 "reminder": {
 "558518": 1795891246.5461907,
