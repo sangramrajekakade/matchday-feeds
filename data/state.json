@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-11-19": 1795084768.9788847,
 "2026-11-20": 1795170067.517929,
 "2026-11-21": 1795255511.907756,
 "2026-11-22": 1795342078.713943,
@@ -19,7 +18,8 @@
 "2026-12-06": 1796553912.9078102,
 "2026-12-07": 1796644614.78791,
 "2026-12-08": 1796736949.487529,
-"2026-12-09": 1796829596.292282
+"2026-12-09": 1796829596.292282,
+"2026-12-10": 1796922544.4192
 },
 "news": {},
 "news_v2": {
@@ -161,12 +161,10 @@
 "news:8eb8631e56616fd7": 1796503697.681396,
 "news:8ee8cb2b626d0b2e": 1795970657.9490855,
 "news:9204629b31b933f9": 1795208141.3380363,
-"news:92bc28266829c8c1": 1795102374.6480367,
 "news:94128aa9cff4978b": 1795342303.8585184,
 "news:942c12c438ba2e10": 1795390115.7487729,
 "news:946645ad8d3213dc": 1796360306.7850442,
 "news:95fa0cbbc22b76b5": 1796606660.7865899,
-"news:98d177b77a9545db": 1795102370.7829523,
 "news:99a0e961d27d8dbc": 1796011570.9923413,
 "news:9beb6cf080d88cd0": 1796725171.9504414,
 "news:9d8482cc6944a999": 1796606659.2382808,
@@ -184,7 +182,6 @@
 "news:b1041e89a51d8b18": 1795832955.6020143,
 "news:b24d2fb3f0de6bd3": 1796421368.2723887,
 "news:b2db13a359aa0d4a": 1795342302.2436206,
-"news:b2f1b5132558aad1": 1795102373.2035303,
 "news:b3287066dd582519": 1795744321.3649378,
 "news:b3dae90db7cc61e9": 1795832960.1899676,
 "news:b5c7b626f46664d2": 1795744318.0921438,
@@ -230,7 +227,6 @@
 "news:e8d4fe680e3d10c5": 1795970662.3912055,
 "news:eafd02acb1d9882c": 1795651175.6264672,
 "news:eb02144a07802ebc": 1796638550.8804498,
-"news:ebe275bc4f13ab64": 1795102369.0435925,
 "news:f02d5b3d7944089b": 1795622095.2749038,
 "news:f1b7ca728dc8b167": 1795314591.8628743,
 "news:f3080cf12919efe4": 1795651180.1812923,
@@ -293,7 +289,6 @@
 "news:t:cost of man utd hiring and firing managers nears 100m": 1795226324.5973043,
 "news:t:crystal palace docked three wsl points for extra substitution against everton": 1795521634.1955752,
 "news:t:csar azpilicueta at chelsea a draw was a catastrophe  if you cant perform youre ": 1795342298.8758292,
-"news:t:culture defence fernandes  pochettinos priorities at man utd": 1795102373.203534,
 "news:t:david squires on  pochettino flying into a storm at manchester united here we go": 1795521630.98083,
 "news:t:derby day arrives as liverpool find belief again with iraola": 1795938617.3563771,
 "news:t:did brilliant maddison mean to score direct from corner": 1796011572.4380116,
@@ -318,7 +313,6 @@
 "news:t:fifa to confirm uk as host for 2035 womens world cup": 1795390112.5933301,
 "news:t:first defeat and first red for ferguson as glentoran falter": 1795226322.5677464,
 "news:t:five days 12 games 48 goals  what can we learn from premiership chaos": 1796269203.7437813,
-"news:t:five return for wales world cup playoff final": 1795102370.7829554,
 "news:t:fivestar slavia prague shock bayern munich in eightgoal thriller": 1796854443.8136857,
 "news:t:fofana has apologised for interview  alonso": 1795717237.1620464,
 "news:t:football daily": 1796799479.2971199,
@@ -408,7 +402,6 @@
 "news:t:pochettino leads man utd fury at yoro red card ruling": 1795560007.3455405,
 "news:t:pochettinos first session leaked on drone footage nations league draw premier le": 1795177866.408266,
 "news:t:premier league 10 things to look out for this weekend": 1795146723.6386213,
-"news:t:premier league clubs to cover legal costs if man city sponsors sue": 1795102369.0435967,
 "news:t:premier league news moyes demands more from grealish iraola wary of united threa": 1795226318.7941427,
 "news:t:premier league resumes kane facing spell on sidelines football news  matchday li": 1795253626.4346757,
 "news:t:premier league sides stumble in europe and bellingham brilliance  football weekl": 1795622093.7101483,
@@ -455,7 +448,6 @@
 "news:t:who is talking rubbish suttons predictions v count binface": 1796360305.1229641,
 "news:t:why counterattacks will be crucial for man city against arsenal  pulis": 1795938620.1889634,
 "news:t:why kmi panel frustrates referees too  and impacts their salary": 1795680045.4323168,
-"news:t:will pochettino fix manchester united will unwin is answering your questions  li": 1795102374.6480398,
 "news:t:wilshere v ramsey  arsenal legends treading similar managerial paths": 1795832960.1899705,
 "news:t:womens world cup 2027 power rankings spain lead the way usa wobble": 1796638546.3084483,
 "news:t:wonder strikes from carles gil and jack harrison help revs end unions season mls": 1796269206.7480683,
@@ -465,7 +457,6 @@
 "news:t:you dont win 345 matches by defending  simeone breaks la liga record": 1795442737.0938263
 },
 "polled": {
-"555081": 1795084768.9788787,
 "555088": 1795170067.5179229,
 "555108": 1795778147.2483847,
 "560645": 1795342078.713937,
@@ -480,6 +471,7 @@
 "564771": 1796644614.7879038,
 "564855": 1796154450.8579342,
 "565872": 1796040390.0693738,
+"575295": 1796922544.4191942,
 "575395": 1795524657.202691,
 "575398": 1795606659.363368,
 "575406": 1795692130.705295,
@@ -487,7 +479,6 @@
 "575419": 1796829596.2922714
 },
 "qotd": {
-"2026-11-19": 1795084773.0852668,
 "2026-11-20": 1795170071.7460537,
 "2026-11-21": 1795255517.0021248,
 "2026-11-22": 1795342083.266949,
@@ -506,7 +497,8 @@
 "2026-12-06": 1796553919.6309962,
 "2026-12-07": 1796644619.3330207,
 "2026-12-08": 1796736954.119723,
-"2026-12-09": 1796829603.119358
+"2026-12-09": 1796829603.119358,
+"2026-12-10": 1796922549.1961927
 },
 "qotd_used": [
 23,
@@ -533,10 +525,10 @@
 7,
 10,
 4,
-13
+13,
+6
 ],
 "quiz": {
-"2026-11-19": 1795084771.7575839,
 "2026-11-20": 1795170070.3580601,
 "2026-11-21": 1795255515.5477436,
 "2026-11-22": 1795342081.8049424,
@@ -555,7 +547,8 @@
 "2026-12-06": 1796553918.1976128,
 "2026-12-07": 1796644617.7258925,
 "2026-12-08": 1796736952.590429,
-"2026-12-09": 1796829599.1295774
+"2026-12-09": 1796829599.1295774,
+"2026-12-10": 1796922547.7264137
 },
 "quiz_used": [
 48,
@@ -582,7 +575,8 @@
 23,
 35,
 28,
-1
+1,
+44
 ],
 "reminder": {
 "558518": 1795891246.5461907,
