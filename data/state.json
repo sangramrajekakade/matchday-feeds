@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-11-20": 1795170067.517929,
 "2026-11-21": 1795255511.907756,
 "2026-11-22": 1795342078.713943,
 "2026-11-23": 1795431923.8209736,
@@ -19,7 +18,8 @@
 "2026-12-07": 1796644614.78791,
 "2026-12-08": 1796736949.487529,
 "2026-12-09": 1796829596.292282,
-"2026-12-10": 1796922544.4192
+"2026-12-10": 1796922544.4192,
+"2026-12-12": 1797014045.6692069
 },
 "news": {},
 "news_v2": {
@@ -125,7 +125,6 @@
 "news:66b0ef57758a711c": 1795717235.603559,
 "news:6fbcdb3aadd76205": 1795253624.8094897,
 "news:717d7b81d6598946": 1796421373.8125799,
-"news:729fd32c6f0579ee": 1795177867.9159746,
 "news:739477671543321a": 1796421372.3073874,
 "news:73ba7ec7087014b7": 1795862908.5461028,
 "news:75b98a0dc0cfc070": 1795406160.3343759,
@@ -196,7 +195,6 @@
 "news:cb03cf9cf0ee1e29": 1795253621.6598215,
 "news:cb27d4a40d87f82d": 1795442737.093823,
 "news:cba7a18944361d0e": 1796606657.6996427,
-"news:cba82a7354c9d320": 1795177863.388114,
 "news:cf01f62c000146e7": 1795583679.2583265,
 "news:d0bfc014980308d8": 1796553751.5961506,
 "news:d10b89f7510d3f4d": 1795583674.3705556,
@@ -210,12 +208,10 @@
 "news:de8937fb53a04f1e": 1795583676.0574102,
 "news:df9bb62f21b94172": 1795891256.5004065,
 "news:e052100444e5f461": 1795744316.3709295,
-"news:e0a6b87e1cdaf670": 1795177866.4082634,
 "news:e339380ffc79a301": 1795651177.0470035,
 "news:e3810c897846e4aa": 1795370287.1258178,
 "news:e41ec6410239cc1c": 1795970660.774902,
 "news:e4d90d8e39ccf289": 1795808892.8189912,
-"news:e5c35bc84ff26d5f": 1795177864.8277154,
 "news:e84c50883ad8d9a8": 1796360301.8265374,
 "news:e84ff34df2710fff": 1796107063.8034499,
 "news:e89479245cb5c791": 1795744319.6933956,
@@ -298,7 +294,6 @@
 "news:t:european football barcelona roar back from two goals down to sink villarreal": 1795390114.3867233,
 "news:t:european football bayern scrape past paderborn as bologna hand roma first defeat": 1796440969.5050359,
 "news:t:european giants eye donnarumma  saturdays gossip": 1796440968.025597,
-"news:t:fan found not guilty of racially abusing semenyo": 1795177863.388118,
 "news:t:fans to protest against old trafford plans marescas pro ref plea dutch fa condem": 1796392768.5854654,
 "news:t:fenerbahce squeeze past shakhtar to seal backtoback wins": 1795651177.0470066,
 "news:t:fernandez dropped anderson scores  man citys 327m midfield dilemma": 1795280804.9039009,
@@ -346,7 +341,6 @@
 "news:t:laughing gas has ended careers  so how common is it in football": 1795680042.4315958,
 "news:t:leicester put five past nonleague dover to reach third round": 1796503692.9198186,
 "news:t:levski fans in hospital after marseille violence premier league news  football l": 1795775552.2913344,
-"news:t:liverpool fan found not guilty of racial abuse after antoine semenyo withdraws f": 1795177867.9159775,
 "news:t:liverpool v manchester united buildup and more premier league news  matchday liv": 1795342303.858521,
 "news:t:liverpool v manchester united premier league  live": 1795370282.2573524,
 "news:t:london city keep up title hunt with emphatic win over crystal palace": 1795314591.8628764,
@@ -392,7 +386,6 @@
 "news:t:people wrote me off  critics fuel calvertlewins leeds revival": 1796503697.6813986,
 "news:t:plymouth parkway  a middle east takeover without the millions": 1796553748.63317,
 "news:t:pochettino leads man utd fury at yoro red card ruling": 1795560007.3455405,
-"news:t:pochettinos first session leaked on drone footage nations league draw premier le": 1795177866.408266,
 "news:t:premier league 10 things to look out for this weekend": 1796962173.233211,
 "news:t:premier league news moyes demands more from grealish iraola wary of united threa": 1795226318.7941427,
 "news:t:premier league resumes kane facing spell on sidelines football news  matchday li": 1795253626.4346757,
@@ -410,7 +403,6 @@
 "news:t:somali ref denied world cup duty is given conference league game": 1796687821.3669837,
 "news:t:southampton win spygate showdown and cambridge savage posh  football weekly  vid": 1796107067.1318738,
 "news:t:spurs deny man city top spot with statement win": 1795370285.2829983,
-"news:t:stoke and birmingham proving you shouldnt judge a book by its cover": 1795177864.8277185,
 "news:t:sweden or serbia england learn euro 2028 qualifying opponents": 1796583784.664048,
 "news:t:the chelsea loanee turning heads and championship defenders at 17": 1795253624.809492,
 "news:t:the detail behind the deception in man city sham deals  over 958 pages": 1796583783.1564229,
@@ -449,7 +441,6 @@
 "news:t:you dont win 345 matches by defending  simeone breaks la liga record": 1795442737.0938263
 },
 "polled": {
-"555088": 1795170067.5179229,
 "555108": 1795778147.2483847,
 "560645": 1795342078.713937,
 "560651": 1795255511.9077497,
@@ -458,6 +449,7 @@
 "560670": 1796259398.704901,
 "560672": 1796553912.9078076,
 "560676": 1796468611.5152586,
+"560689": 1797014045.6692019,
 "564753": 1795431923.8209672,
 "564759": 1795862735.5500078,
 "564771": 1796644614.7879038,
@@ -471,7 +463,6 @@
 "575419": 1796829596.2922714
 },
 "qotd": {
-"2026-11-20": 1795170071.7460537,
 "2026-11-21": 1795255517.0021248,
 "2026-11-22": 1795342083.266949,
 "2026-11-23": 1795431929.3047109,
@@ -490,7 +481,8 @@
 "2026-12-07": 1796644619.3330207,
 "2026-12-08": 1796736954.119723,
 "2026-12-09": 1796829603.119358,
-"2026-12-10": 1796922549.1961927
+"2026-12-10": 1796922549.1961927,
+"2026-12-12": 1797014050.1689465
 },
 "qotd_used": [
 23,
@@ -518,10 +510,10 @@
 10,
 4,
 13,
-6
+6,
+22
 ],
 "quiz": {
-"2026-11-20": 1795170070.3580601,
 "2026-11-21": 1795255515.5477436,
 "2026-11-22": 1795342081.8049424,
 "2026-11-23": 1795431926.7707903,
@@ -540,7 +532,8 @@
 "2026-12-07": 1796644617.7258925,
 "2026-12-08": 1796736952.590429,
 "2026-12-09": 1796829599.1295774,
-"2026-12-10": 1796922547.7264137
+"2026-12-10": 1796922547.7264137,
+"2026-12-12": 1797014048.7243817
 },
 "quiz_used": [
 48,
@@ -568,7 +561,8 @@
 35,
 28,
 1,
-44
+44,
+10
 ],
 "reminder": {
 "558518": 1795891246.5461907,
