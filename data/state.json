@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-11-22": 1795342078.713943,
 "2026-11-23": 1795431923.8209736,
 "2026-11-24": 1795524657.202698,
 "2026-11-25": 1795606659.3633747,
@@ -18,7 +17,8 @@
 "2026-12-08": 1796736949.487529,
 "2026-12-09": 1796829596.292282,
 "2026-12-10": 1796922544.4192,
-"2026-12-12": 1797014045.6692069
+"2026-12-12": 1797014045.6692069,
+"2026-12-13": 1797179449.1052473
 },
 "news": {},
 "news_v2": {
@@ -116,7 +116,6 @@
 "news:5e73ad5219e5699a": 1795911218.776512,
 "news:60d5b5a6d5db4d58": 1796503696.2201374,
 "news:616b1959d6231a2f": 1795938618.7761996,
-"news:643e2dc453b3920e": 1795342298.875825,
 "news:64dec76936709454": 1796360303.497257,
 "news:65fd2fe361d18acf": 1796473563.1771262,
 "news:66b0ef57758a711c": 1795717235.603559,
@@ -136,7 +135,6 @@
 "news:85e3bd8bfe338b85": 1796183940.233091,
 "news:85f37cbf6b1372b0": 1795484885.0750413,
 "news:86c1edda05384365": 1796725173.3788016,
-"news:88e63b0ef5c4a469": 1795342300.6483703,
 "news:8a36c7d68bb99cdd": 1796962173.2332084,
 "news:8a52791dac1667a2": 1795775549.29578,
 "news:8a8fdbfe4ef4f101": 1796583779.9783776,
@@ -149,7 +147,6 @@
 "news:8eb8631e56616fd7": 1796503697.681396,
 "news:8ee8cb2b626d0b2e": 1795970657.9490855,
 "news:91ca237be916bd79": 1796962171.5764668,
-"news:94128aa9cff4978b": 1795342303.8585184,
 "news:942c12c438ba2e10": 1795390115.7487729,
 "news:946645ad8d3213dc": 1796360306.7850442,
 "news:95fa0cbbc22b76b5": 1796606660.7865899,
@@ -167,7 +164,6 @@
 "news:b08f9cfac5c53c92": 1796854443.813683,
 "news:b1041e89a51d8b18": 1795832955.6020143,
 "news:b24d2fb3f0de6bd3": 1796421368.2723887,
-"news:b2db13a359aa0d4a": 1795342302.2436206,
 "news:b3287066dd582519": 1795744321.3649378,
 "news:b3dae90db7cc61e9": 1795832960.1899676,
 "news:b5c7b626f46664d2": 1795744318.0921438,
@@ -262,7 +258,6 @@
 "news:t:clashes mar european games as macron condemns violence": 1795775550.8944235,
 "news:t:clear as day  pundits baffled by gyokeres handball call": 1796011569.2506933,
 "news:t:crystal palace docked three wsl points for extra substitution against everton": 1795521634.1955752,
-"news:t:csar azpilicueta at chelsea a draw was a catastrophe  if you cant perform youre ": 1795342298.8758292,
 "news:t:david squires on  pochettino flying into a storm at manchester united here we go": 1795521630.98083,
 "news:t:derby day arrives as liverpool find belief again with iraola": 1795938617.3563771,
 "news:t:did brilliant maddison mean to score direct from corner": 1796011572.4380116,
@@ -325,7 +320,6 @@
 "news:t:leicester put five past nonleague dover to reach third round": 1796503692.9198186,
 "news:t:levski fans in hospital after marseille violence premier league news  football l": 1795775552.2913344,
 "news:t:liverpool face inform leeds and manchester city tackle chelsea  matchday live": 1797074425.6330187,
-"news:t:liverpool v manchester united buildup and more premier league news  matchday liv": 1795342303.858521,
 "news:t:liverpool v manchester united premier league  live": 1795370282.2573524,
 "news:t:loss to barca shows how man city have fallen behind  and they could fall further": 1796799480.745428,
 "news:t:main man calvertlewin finding his sweet spot": 1796522645.755219,
@@ -356,7 +350,6 @@
 "news:t:nonnegotiable  frank rules out january palace exit for mateta": 1796962169.5871284,
 "news:t:north london derby awaits and newcastle v sunderland buildup  matchday live": 1796553751.5961533,
 "news:t:norwich boss clement to take medical leave from club": 1796638549.2136502,
-"news:t:not the right time  fernandes pauses man utd contract talks": 1795342302.2436235,
 "news:t:nottingham forest v chelsea premier league  live": 1795808894.3879075,
 "news:t:notts county hold off guiseley fightback to reach fa cup third round": 1796687822.7949917,
 "news:t:oli mcburnie on target again as hull add to sinking feeling at crystal palace": 1795970657.9490895,
@@ -375,7 +368,6 @@
 "news:t:professional footballers face double the risk of motor neurone disease": 1796962174.7668104,
 "news:t:ranking the premier leagues ultimate freekick specialists": 1795862904.8858304,
 "news:t:rayan cherki magic denies napoli but manchester citys struggles continue": 1795560005.655679,
-"news:t:robins aims for the stars as stoke dream of premier league return": 1795342300.648373,
 "news:t:rotherhams firsthalf blitz secures win over bristol rovers": 1796503694.6827679,
 "news:t:san siro day out turns into nightmare but sunderland still growing": 1796962171.5764697,
 "news:t:saudi arabias pif looking to sell 25 of newcastle through share issue": 1795622099.0378582,
@@ -417,7 +409,6 @@
 },
 "polled": {
 "555108": 1795778147.2483847,
-"560645": 1795342078.713937,
 "560654": 1795949494.5540245,
 "560662": 1796354976.0879335,
 "560670": 1796259398.704901,
@@ -427,6 +418,7 @@
 "564753": 1795431923.8209672,
 "564759": 1795862735.5500078,
 "564771": 1796644614.7879038,
+"564787": 1797179449.1052418,
 "564855": 1796154450.8579342,
 "565872": 1796040390.0693738,
 "575295": 1796922544.4191942,
@@ -437,7 +429,6 @@
 "575419": 1796829596.2922714
 },
 "qotd": {
-"2026-11-22": 1795342083.266949,
 "2026-11-23": 1795431929.3047109,
 "2026-11-24": 1795524661.649197,
 "2026-11-25": 1795606663.6987154,
@@ -455,7 +446,8 @@
 "2026-12-08": 1796736954.119723,
 "2026-12-09": 1796829603.119358,
 "2026-12-10": 1796922549.1961927,
-"2026-12-12": 1797014050.1689465
+"2026-12-12": 1797014050.1689465,
+"2026-12-13": 1797179453.454499
 },
 "qotd_used": [
 23,
@@ -484,10 +476,10 @@
 4,
 13,
 6,
-22
+22,
+19
 ],
 "quiz": {
-"2026-11-22": 1795342081.8049424,
 "2026-11-23": 1795431926.7707903,
 "2026-11-24": 1795524660.1875608,
 "2026-11-25": 1795606662.2850904,
@@ -505,7 +497,8 @@
 "2026-12-08": 1796736952.590429,
 "2026-12-09": 1796829599.1295774,
 "2026-12-10": 1796922547.7264137,
-"2026-12-12": 1797014048.7243817
+"2026-12-12": 1797014048.7243817,
+"2026-12-13": 1797179452.031861
 },
 "quiz_used": [
 48,
@@ -534,7 +527,8 @@
 28,
 1,
 44,
-10
+10,
+27
 ],
 "reminder": {
 "558518": 1795891246.5461907,
@@ -546,7 +540,6 @@
 "555091": 1795680036.6078556,
 "555093": 1795484875.3656366,
 "555094": 1795406150.5129108,
-"555095": 1795342294.3507512,
 "555096": 1795406150.5129077,
 "555097": 1795484875.3656263,
 "555099": 1795583648.1744406,
