@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-11-23": 1795431923.8209736,
 "2026-11-24": 1795524657.202698,
 "2026-11-25": 1795606659.3633747,
 "2026-11-26": 1795692130.7053022,
@@ -18,7 +17,8 @@
 "2026-12-09": 1796829596.292282,
 "2026-12-10": 1796922544.4192,
 "2026-12-12": 1797014045.6692069,
-"2026-12-13": 1797179449.1052473
+"2026-12-13": 1797179449.1052473,
+"2026-12-14": 1797270808.3512278
 },
 "news": {},
 "news_v2": {
@@ -44,7 +44,6 @@
 "news:1656705b04f78577": 1796899060.5223324,
 "news:1656cf65a5c9281c": 1796638547.7253652,
 "news:181c34213b0cc643": 1795651178.6938748,
-"news:198bea2632ffd56c": 1795442738.4974866,
 "news:19da2d0a2fe40955": 1797131234.7090938,
 "news:1c23f62190c0bbc0": 1795484882.0397515,
 "news:1c7e1676187c3b14": 1797023627.5809057,
@@ -55,7 +54,6 @@
 "news:227aa4db0216d90d": 1795862904.8858263,
 "news:237ac4ba88f875e6": 1796854445.2918458,
 "news:24776c3ab0de939c": 1796107067.1318705,
-"news:26cd66e51c13baf1": 1795442735.633073,
 "news:280cae904d4275cf": 1795680045.432314,
 "news:289f06a92ebef369": 1795583677.6771429,
 "news:29ff31418c5603af": 1796638549.2136476,
@@ -67,7 +65,6 @@
 "news:2cd30cdc747ab6a9": 1796269206.748065,
 "news:2dd9e9a883d87db3": 1797185607.8644502,
 "news:2f35100358430549": 1796473561.610581,
-"news:2fda23c17fe5448a": 1795442740.0480025,
 "news:30bb0a91c5c4ef5a": 1796799476.385468,
 "news:30ca271f1e7e4531": 1796583784.6640449,
 "news:312668100d93eba2": 1797074424.0651934,
@@ -175,7 +172,6 @@
 "news:c56e020f3e466af3": 1795680040.9672542,
 "news:c7cd49c680d46246": 1796606656.0779138,
 "news:cadc61e4f1b71416": 1795911220.1883829,
-"news:cb27d4a40d87f82d": 1795442737.093823,
 "news:cba7a18944361d0e": 1796606657.6996427,
 "news:cf01f62c000146e7": 1795583679.2583265,
 "news:d0bfc014980308d8": 1796553751.5961506,
@@ -267,7 +263,6 @@
 "news:t:emery praises garnacho attitude after villa selection snub": 1795808892.8189936,
 "news:t:england unthinkable without 150cap bronze": 1796392770.0705864,
 "news:t:enzo maresca relishing chelsea reunion after divorce and happy despite city stri": 1797023622.8650255,
-"news:t:esposito emulates vieri with inter hattrick but de ketelaere haunts him again": 1795442738.4974897,
 "news:t:europa league bournemouth make it a perfect 10 while celtic leave it late": 1795744318.0921464,
 "news:t:european football bayern scrape past paderborn as bologna hand roma first defeat": 1796440969.5050359,
 "news:t:european giants eye donnarumma  saturdays gossip": 1796440968.025597,
@@ -321,7 +316,6 @@
 "news:t:man utd keen on spurs udogie  wednesdays gossip": 1796767237.1008086,
 "news:t:man utd trigger fernandes oneyear contract extension": 1795862908.5461056,
 "news:t:manchester united should be relegated it would be good for football and good for": 1796421372.3073907,
-"news:t:manchester united to appeal against leny yoro red card in defeat by liverpool": 1795442740.0480063,
 "news:t:manchester united v brentford buildup premier league news and more  matchday liv": 1795862910.1366527,
 "news:t:manchester united v rb leipzig aston villa v psg and more champions league  live": 1796767238.6594207,
 "news:t:maresca faces chelsea reunion after bitter separation": 1797074421.0157235,
@@ -380,7 +374,6 @@
 "news:t:wales feel the pain at someone elses party": 1796553747.0712101,
 "news:t:watch match of the day": 1795993177.3413174,
 "news:t:watch rangers go top by beating hibs amid controversy": 1796725170.5211878,
-"news:t:watford set to appoint former romania boss iordanescu": 1795442735.6330788,
 "news:t:we cannot remain silent senegal protest as morocco dominate african awards": 1796421368.2723942,
 "news:t:were sunderland lucky with penalty decisions": 1796606657.6996458,
 "news:t:what farke is doing right at leeds united": 1795911221.8825386,
@@ -396,18 +389,17 @@
 "news:t:wilshere v ramsey  arsenal legends treading similar managerial paths": 1795832960.1899705,
 "news:t:womens world cup 2027 power rankings spain lead the way usa wobble": 1796638546.3084483,
 "news:t:wonder strikes from carles gil and jack harrison help revs end unions season mls": 1796269206.7480683,
-"news:t:xabi alonso struggles to silence critics before chelseas key liverpool test": 1796421370.6495504,
-"news:t:you dont win 345 matches by defending  simeone breaks la liga record": 1795442737.0938263
+"news:t:xabi alonso struggles to silence critics before chelseas key liverpool test": 1796421370.6495504
 },
 "polled": {
 "555108": 1795778147.2483847,
+"558489": 1797270808.3512208,
 "560654": 1795949494.5540245,
 "560662": 1796354976.0879335,
 "560670": 1796259398.704901,
 "560672": 1796553912.9078076,
 "560676": 1796468611.5152586,
 "560689": 1797014045.6692019,
-"564753": 1795431923.8209672,
 "564759": 1795862735.5500078,
 "564771": 1796644614.7879038,
 "564787": 1797179449.1052418,
@@ -421,7 +413,6 @@
 "575419": 1796829596.2922714
 },
 "qotd": {
-"2026-11-23": 1795431929.3047109,
 "2026-11-24": 1795524661.649197,
 "2026-11-25": 1795606663.6987154,
 "2026-11-26": 1795692134.9876935,
@@ -439,7 +430,8 @@
 "2026-12-09": 1796829603.119358,
 "2026-12-10": 1796922549.1961927,
 "2026-12-12": 1797014050.1689465,
-"2026-12-13": 1797179453.454499
+"2026-12-13": 1797179453.454499,
+"2026-12-14": 1797270813.0157633
 },
 "qotd_used": [
 23,
@@ -469,10 +461,10 @@
 13,
 6,
 22,
-19
+19,
+28
 ],
 "quiz": {
-"2026-11-23": 1795431926.7707903,
 "2026-11-24": 1795524660.1875608,
 "2026-11-25": 1795606662.2850904,
 "2026-11-26": 1795692133.5508595,
@@ -490,7 +482,8 @@
 "2026-12-09": 1796829599.1295774,
 "2026-12-10": 1796922547.7264137,
 "2026-12-12": 1797014048.7243817,
-"2026-12-13": 1797179452.031861
+"2026-12-13": 1797179452.031861,
+"2026-12-14": 1797270811.2685053
 },
 "quiz_used": [
 48,
@@ -520,7 +513,8 @@
 1,
 44,
 10,
-27
+27,
+34
 ],
 "reminder": {
 "558518": 1795891246.5461907,
@@ -856,7 +850,6 @@
 "2026-12-12": 1797049973.980545
 },
 "weekly": {
-"2026-W48": 1795436761.83466,
 "2026-W49": 1796045362.3347425,
 "2026-W50": 1796649122.2640114
 }
