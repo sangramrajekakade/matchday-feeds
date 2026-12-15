@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-11-24": 1795524657.202698,
 "2026-11-25": 1795606659.3633747,
 "2026-11-26": 1795692130.7053022,
 "2026-11-27": 1795778147.248389,
@@ -18,7 +17,8 @@
 "2026-12-10": 1796922544.4192,
 "2026-12-12": 1797014045.6692069,
 "2026-12-13": 1797179449.1052473,
-"2026-12-14": 1797270808.3512278
+"2026-12-14": 1797270808.3512278,
+"2026-12-16": 1797372022.2221434
 },
 "news": {},
 "news_v2": {
@@ -50,7 +50,6 @@
 "news:1c8d7b2a53bb3b65": 1796503692.9198143,
 "news:1e5bfdc9a53cc65b": 1795938620.1889608,
 "news:1fe3bc5d8d60cd43": 1797131237.4871683,
-"news:20f63212e50a047a": 1795521629.5156047,
 "news:227aa4db0216d90d": 1795862904.8858263,
 "news:237ac4ba88f875e6": 1796854445.2918458,
 "news:24776c3ab0de939c": 1796107067.1318705,
@@ -69,7 +68,6 @@
 "news:30bb0a91c5c4ef5a": 1796799476.385468,
 "news:30ca271f1e7e4531": 1796583784.6640449,
 "news:312668100d93eba2": 1797074424.0651934,
-"news:3244f5e8823e4eec": 1795521630.9808266,
 "news:33134174eb634ad6": 1796522647.1416986,
 "news:343bdc1a01e2dd44": 1796553747.0712063,
 "news:3462e91a3e6b4264": 1795560007.3455374,
@@ -121,7 +119,6 @@
 "news:739477671543321a": 1796421372.3073874,
 "news:73ba7ec7087014b7": 1795862908.5461028,
 "news:76e2a6012fb4a0a9": 1796799480.7454255,
-"news:7b40713d7c90fd34": 1795521632.4986174,
 "news:7e580047c7982aa1": 1796687824.1575012,
 "news:7edeecb11766b644": 1797185606.2932684,
 "news:7facf2b19ab2efa2": 1795717237.162043,
@@ -137,7 +134,6 @@
 "news:8a8fdbfe4ef4f101": 1796583779.9783776,
 "news:8bafa1b35eefa2f3": 1795808889.775301,
 "news:8d300b442e04dc08": 1796011567.6700275,
-"news:8d4bda4a23e385ed": 1795521634.195572,
 "news:8df5afde8c9be7bf": 1796522645.7552156,
 "news:8e4deae1cce8e2f9": 1796899058.9463894,
 "news:8eb8631e56616fd7": 1796503697.681396,
@@ -222,7 +218,6 @@
 "news:t:attempted murder investigation into marseille violence": 1796054284.6402204,
 "news:t:barcelona v manchester city champions league  live": 1796767240.5159054,
 "news:t:barnet avoid upset with extratime victory over plymouth parkway": 1796606660.7865927,
-"news:t:barnet footballer isiah noelwilliams charged with three counts of rape": 1795521629.5156095,
 "news:t:barrow and exeter get chance to slay premier league giants in fa cup thirdround ": 1796687819.850091,
 "news:t:barrow through to fa cup third round after dramatic penalty shootout": 1796522650.775892,
 "news:t:bellingham plays down zidane comparison after wonder goal": 1795583677.6771462,
@@ -250,10 +245,8 @@
 "news:t:clashes mar european games as macron condemns violence": 1795775550.8944235,
 "news:t:clear as day  pundits baffled by gyokeres handball call": 1796011569.2506933,
 "news:t:coventry v aston villa premier league  live": 1797185606.2932708,
-"news:t:crystal palace docked three wsl points for extra substitution against everton": 1795521634.1955752,
 "news:t:crystal palace hold defending champions man city in entertaining draw": 1797185609.31205,
 "news:t:crystal palace v manchester united premier league  live": 1797185607.864453,
-"news:t:david squires on  pochettino flying into a storm at manchester united here we go": 1795521630.98083,
 "news:t:de zerbis january dilemma as tottenham striker problems laid bare": 1797312563.3391747,
 "news:t:derby day arrives as liverpool find belief again with iraola": 1795938617.3563771,
 "news:t:did brilliant maddison mean to score direct from corner": 1796011572.4380116,
@@ -281,7 +274,6 @@
 "news:t:gabriel rescues derby point for arsenal after kudus spectacular spurs strike": 1796583779.9783802,
 "news:t:germanys freigang given 16month ban over drugs test issues": 1795717238.7992945,
 "news:t:glasner praises smart igor jesus after chelsea win": 1795832958.7350144,
-"news:t:glens boss ferguson apologises after sevengame ban": 1795521632.4986205,
 "news:t:gykeres hands us the perfect finale to a premier league age of rage classic  bar": 1795993175.9006224,
 "news:t:has scotland got another threeteam title race on its hands": 1796011567.6700304,
 "news:t:hearts european hopes hang by a thread but vrancken proud": 1795744319.6933985,
@@ -406,14 +398,12 @@
 "564855": 1796154450.8579342,
 "565872": 1796040390.0693738,
 "575295": 1796922544.4191942,
-"575395": 1795524657.202691,
 "575398": 1795606659.363368,
 "575406": 1795692130.705295,
 "575413": 1796736949.4875228,
 "575419": 1796829596.2922714
 },
 "qotd": {
-"2026-11-24": 1795524661.649197,
 "2026-11-25": 1795606663.6987154,
 "2026-11-26": 1795692134.9876935,
 "2026-11-27": 1795778151.9638135,
@@ -431,7 +421,8 @@
 "2026-12-10": 1796922549.1961927,
 "2026-12-12": 1797014050.1689465,
 "2026-12-13": 1797179453.454499,
-"2026-12-14": 1797270813.0157633
+"2026-12-14": 1797270813.0157633,
+"2026-12-16": 1797372026.9811065
 },
 "qotd_used": [
 23,
@@ -462,10 +453,10 @@
 6,
 22,
 19,
-28
+28,
+14
 ],
 "quiz": {
-"2026-11-24": 1795524660.1875608,
 "2026-11-25": 1795606662.2850904,
 "2026-11-26": 1795692133.5508595,
 "2026-11-27": 1795778150.510553,
@@ -483,7 +474,8 @@
 "2026-12-10": 1796922547.7264137,
 "2026-12-12": 1797014048.7243817,
 "2026-12-13": 1797179452.031861,
-"2026-12-14": 1797270811.2685053
+"2026-12-14": 1797270811.2685053,
+"2026-12-16": 1797372025.183602
 },
 "quiz_used": [
 48,
@@ -514,7 +506,8 @@
 44,
 10,
 27,
-34
+34,
+5
 ],
 "reminder": {
 "558518": 1795891246.5461907,
