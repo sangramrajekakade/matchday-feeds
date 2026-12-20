@@ -17,7 +17,8 @@
 "2026-12-16": 1797372022.2221434,
 "2026-12-17": 1797497112.0809035,
 "2026-12-18": 1797583212.118635,
-"2026-12-19": 1797668605.154486
+"2026-12-19": 1797668605.154486,
+"2026-12-20": 1797755910.164856
 },
 "news": {},
 "news_v2": {
@@ -46,14 +47,12 @@
 "news:1c7e1676187c3b14": 1797023627.5809057,
 "news:1c8d7b2a53bb3b65": 1796503692.9198143,
 "news:1d197b6652b4d6f2": 1797730827.5026743,
-"news:1e5bfdc9a53cc65b": 1795938620.1889608,
 "news:1fe3bc5d8d60cd43": 1797131237.4871683,
 "news:237ac4ba88f875e6": 1796854445.2918458,
 "news:24776c3ab0de939c": 1796107067.1318705,
 "news:29ff31418c5603af": 1796638549.2136476,
 "news:2a6ad61ad127208f": 1797384542.2173948,
 "news:2abc6989aff7e579": 1796183938.5394766,
-"news:2b16d1895a6ec111": 1795938615.6509356,
 "news:2c3fdbe5e2faf55d": 1797074421.015719,
 "news:2ca850eccc0ea9c4": 1796183936.5959852,
 "news:2cd30cdc747ab6a9": 1796269206.748065,
@@ -115,7 +114,6 @@
 "news:5e01427fff24c1f4": 1797538660.919706,
 "news:5e612d8a6574dc28": 1797185609.3120477,
 "news:60d5b5a6d5db4d58": 1796503696.2201374,
-"news:616b1959d6231a2f": 1795938618.7761996,
 "news:62988dd32d283d33": 1797626680.0549545,
 "news:64dec76936709454": 1796360303.497257,
 "news:6556cc974d46463d": 1797521859.5085685,
@@ -213,7 +211,6 @@
 "news:e8d4fe680e3d10c5": 1795970662.3912055,
 "news:ea77032b5088ce58": 1796962169.5871239,
 "news:eb02144a07802ebc": 1796638550.8804498,
-"news:f3fb141794702dac": 1795938617.356374,
 "news:f53a3279735729e8": 1797626681.5187056,
 "news:f6458a0b1703d714": 1796553748.6331668,
 "news:f77ecb92e4ccb76d": 1796360305.1229615,
@@ -236,7 +233,6 @@
 "news:t:are we finally seeing the best of de zerbis spurs": 1796606659.2382853,
 "news:t:arsenal absolutely stunned real madrid score twice inside four minutes": 1796854440.736216,
 "news:t:arsenal manchester city and the absurd pursuit of referee conspiracies": 1796054287.6363173,
-"news:t:arsenal v man city the title showdown that probably doesnt matter": 1795938618.7762022,
 "news:t:arsenal v manchester city premier league  live": 1795970662.3912084,
 "news:t:as mls champions the vancouver whitecaps proved to be a juggernaut of depth": 1797696099.2035372,
 "news:t:attempted murder investigation into marseille violence": 1796054284.6402204,
@@ -261,7 +257,6 @@
 "news:t:championship roundup ajala banishes west hams awayday blues at birmingham": 1797696097.616269,
 "news:t:change of striker but same story as lack of killer instinct hurts arsenal": 1796269205.2939558,
 "news:t:charlie nicholas i knew my days were numbered when george graham got the arsenal": 1797235671.4158382,
-"news:t:chelsea eye estevao swap with barca  sundays gossip": 1795938615.6509385,
 "news:t:chelsea v liverpool premier league  live": 1796473563.177129,
 "news:t:cherkis perfect response serves as reminder of magical talent": 1797384542.217399,
 "news:t:chiesa seeking liverpool exit  saturdays gossip": 1797658538.3805525,
@@ -275,7 +270,6 @@
 "news:t:de zerbis january dilemma as tottenham striker problems laid bare": 1797312563.3391747,
 "news:t:dead ball experts a story of life death and a football pitch in a park  barney r": 1797626680.0549576,
 "news:t:decisions were made matt turner on the dream of winning mls cup and his usmnt sn": 1797538660.9197092,
-"news:t:derby day arrives as liverpool find belief again with iraola": 1795938617.3563771,
 "news:t:diaz and upamecano earn bayern win over werder bremen": 1797638812.1130989,
 "news:t:did brilliant maddison mean to score direct from corner": 1796011572.4380116,
 "news:t:did gabriel foul donnarumma on arsenal equaliser": 1796011570.9923449,
@@ -428,7 +422,6 @@
 "news:t:who is close to a yellowcard suspension in champions league": 1796899062.0695884,
 "news:t:who is talking rubbish suttons predictions v count binface": 1796360305.1229641,
 "news:t:why arsenal  man city enter playoffs without fear": 1797473009.6547585,
-"news:t:why counterattacks will be crucial for man city against arsenal  pulis": 1795938620.1889634,
 "news:t:why spurs should have been given a penalty in liverpool loss": 1797730823.9874005,
 "news:t:womens world cup 2027 power rankings spain lead the way usa wobble": 1796638546.3084483,
 "news:t:wonder strikes from carles gil and jack harrison help revs end unions season mls": 1796269206.7480683,
@@ -443,6 +436,7 @@
 "560672": 1796553912.9078076,
 "560676": 1796468611.5152586,
 "560689": 1797014045.6692019,
+"560699": 1797755910.1648505,
 "560700": 1797668605.1544795,
 "564771": 1796644614.7879038,
 "564787": 1797179449.1052418,
@@ -470,12 +464,14 @@
 "2026-12-16": 1797372026.9811065,
 "2026-12-17": 1797497116.2508419,
 "2026-12-18": 1797583216.7145967,
-"2026-12-19": 1797668609.4377835
+"2026-12-19": 1797668609.4377835,
+"2026-12-20": 1797755914.4356468
 },
 "qotd_used": [
 20,
 4,
-24
+24,
+18
 ],
 "quiz": {
 "2026-11-29": 1795949497.3614252,
@@ -495,7 +491,8 @@
 "2026-12-16": 1797372025.183602,
 "2026-12-17": 1797497114.8506863,
 "2026-12-18": 1797583215.226724,
-"2026-12-19": 1797668607.9963048
+"2026-12-19": 1797668607.9963048,
+"2026-12-20": 1797755913.0211868
 },
 "quiz_used": [
 48,
@@ -530,7 +527,8 @@
 5,
 43,
 16,
-54
+54,
+37
 ],
 "reminder": {
 "560676": 1796473555.6083071,
@@ -670,9 +668,6 @@
 "560696": 1797710126.7644114,
 "560698": 1797710126.7644215,
 "560700": 1797710126.7644324,
-"561969": 1795938611.5120091,
-"561972": 1795938611.5120027,
-"561973": 1795938611.5120122,
 "561976": 1795993145.9251127,
 "561977": 1796522622.457486,
 "561978": 1796522622.4575186,
