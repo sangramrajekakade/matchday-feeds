@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-11-29": 1795949494.554031,
 "2026-11-30": 1796040390.0693803,
 "2026-12-02": 1796154450.85794,
 "2026-12-03": 1796259398.7049065,
@@ -30,6 +29,7 @@
 "news:07958267beb4320b": 1796107062.3317163,
 "news:084ea2074c30b10f": 1795993175.900619,
 "news:0aa8b6a93d4fbe40": 1796854442.174467,
+"news:0ac19e56532fbc1c": 1797775477.5406768,
 "news:0cd46b07f641092d": 1796054286.1819777,
 "news:0e1ccc4850571bc5": 1797312561.6976342,
 "news:105346fe3d7931a0": 1797566343.1298757,
@@ -113,6 +113,7 @@
 "news:5d7679b17d201b39": 1796522650.775888,
 "news:5e01427fff24c1f4": 1797538660.919706,
 "news:5e612d8a6574dc28": 1797185609.3120477,
+"news:5f2c5bb80152db30": 1797775475.9882517,
 "news:60d5b5a6d5db4d58": 1796503696.2201374,
 "news:62988dd32d283d33": 1797626680.0549545,
 "news:64dec76936709454": 1796360303.497257,
@@ -129,11 +130,13 @@
 "news:736d7c9f239f815e": 1797456641.0711825,
 "news:739477671543321a": 1796421372.3073874,
 "news:7448967dae0cba6b": 1797551155.8154273,
+"news:74ca30381738fa02": 1797775479.0656621,
 "news:76e2a6012fb4a0a9": 1796799480.7454255,
 "news:7e1becca21e8ea82": 1797425447.3373175,
 "news:7e580047c7982aa1": 1796687824.1575012,
 "news:7edeecb11766b644": 1797185606.2932684,
 "news:7f97c3b2c605343a": 1797638815.507817,
+"news:80931c9abe260786": 1797775480.7086167,
 "news:80a27bb8e6c973c6": 1797710142.564932,
 "news:828cbeb89f853273": 1797551158.895877,
 "news:83ed0fd0d79ac52b": 1796269203.7437778,
@@ -257,11 +260,13 @@
 "news:t:championship roundup ajala banishes west hams awayday blues at birmingham": 1797696097.616269,
 "news:t:change of striker but same story as lack of killer instinct hurts arsenal": 1796269205.2939558,
 "news:t:charlie nicholas i knew my days were numbered when george graham got the arsenal": 1797235671.4158382,
+"news:t:charlton 03 arsenal manchester city v everton womens super league  live": 1797775479.0656648,
 "news:t:chelsea v liverpool premier league  live": 1796473563.177129,
 "news:t:cherkis perfect response serves as reminder of magical talent": 1797384542.217399,
 "news:t:chiesa seeking liverpool exit  saturdays gossip": 1797658538.3805525,
 "news:t:clear as day  pundits baffled by gyokeres handball call": 1796011569.2506933,
 "news:t:clement celebrates norwich win on call with team": 1797710144.0202668,
+"news:t:cleverley leaves plymouth to take over at rosenborg": 1797775475.9882545,
 "news:t:could valdimarsson have saved barnes freekick": 1797730825.823722,
 "news:t:coventry v aston villa premier league  live": 1797185606.2932708,
 "news:t:crystal palace hold defending champions man city in entertaining draw": 1797185609.31205,
@@ -297,6 +302,7 @@
 "news:t:gakpo stars while solanke flops  player ratings for liverpool v spurs": 1797710145.507155,
 "news:t:gykeres hands us the perfect finale to a premier league age of rage classic  bar": 1795993175.9006224,
 "news:t:has scotland got another threeteam title race on its hands": 1796011567.6700304,
+"news:t:he loved wales  logan recalls yoraths welsh pride": 1797775477.5406797,
 "news:t:hes forcing it  what went wrong with donnarumma blunder": 1797730829.2795982,
 "news:t:hojlund and de bruyne score as napoli seal vital win against brugge": 1796854445.291849,
 "news:t:how to follow the champions league on the bbc": 1796725171.9504442,
@@ -390,6 +396,7 @@
 "news:t:southampton win spygate showdown and cambridge savage posh  football weekly  vid": 1796107067.1318738,
 "news:t:special nyoni impresses as youngsters bring excitement back to anfield": 1797473008.000491,
 "news:t:spurs crying out for a goalscorer  and a penalty": 1797720442.4260485,
+"news:t:sunderland v crystal palace brighton v ipswich nottingham forest v everton premi": 1797775480.7086194,
 "news:t:suttons predictions v mr blobby  the wild things": 1797566338.4967704,
 "news:t:sweden or serbia england learn euro 2028 qualifying opponents": 1796583784.664048,
 "news:t:the detail behind the deception in man city sham deals  over 958 pages": 1796583783.1564229,
@@ -430,7 +437,6 @@
 "polled": {
 "558482": 1797583212.1186292,
 "558489": 1797270808.3512208,
-"560654": 1795949494.5540245,
 "560662": 1796354976.0879335,
 "560670": 1796259398.704901,
 "560672": 1796553912.9078076,
@@ -447,7 +453,6 @@
 "575419": 1796829596.2922714
 },
 "qotd": {
-"2026-11-29": 1795949498.7224016,
 "2026-11-30": 1796040394.9489772,
 "2026-12-02": 1796154455.3542871,
 "2026-12-03": 1796259405.9298763,
@@ -474,7 +479,6 @@
 18
 ],
 "quiz": {
-"2026-11-29": 1795949497.3614252,
 "2026-11-30": 1796040392.9242895,
 "2026-12-02": 1796154453.9356298,
 "2026-12-03": 1796259404.3077734,
@@ -532,7 +536,8 @@
 ],
 "reminder": {
 "560676": 1796473555.6083071,
-"564771": 1796583764.8427598
+"564771": 1796583764.8427598,
+"564794": 1797775470.6049216
 },
 "result": {
 "555100": 1796011563.225132,
@@ -556,6 +561,7 @@
 "558480": 1797696089.3530653,
 "558481": 1797720428.446976,
 "558482": 1797626673.0939233,
+"558484": 1797775469.0689776,
 "558486": 1797638800.8145428,
 "558489": 1797235650.744775,
 "558490": 1797131218.243157,
@@ -584,6 +590,7 @@
 "558517": 1795993145.9251106,
 "558793": 1797710126.7644353,
 "558794": 1797638800.8145351,
+"558798": 1797775469.0689738,
 "558799": 1797720428.4469795,
 "558800": 1797710126.7644274,
 "558801": 1797235650.7447727,
