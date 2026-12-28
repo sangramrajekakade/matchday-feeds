@@ -42,7 +42,6 @@
 "news:151000dfef26faab": 1798271098.3313322,
 "news:164fa56ddc9ce668": 1796854440.7362132,
 "news:1656705b04f78577": 1796899060.5223324,
-"news:1656cf65a5c9281c": 1796638547.7253652,
 "news:1757c5a6d201151d": 1797804479.4618068,
 "news:182884e33d60b00b": 1797456635.4893281,
 "news:18d069a6f6fb43a6": 1797922555.2757864,
@@ -59,7 +58,6 @@
 "news:226ca576375150d6": 1797987816.1226387,
 "news:237ac4ba88f875e6": 1796854445.2918458,
 "news:28fd3e3a495e3d6b": 1798059874.0036237,
-"news:29ff31418c5603af": 1796638549.2136476,
 "news:2a6ad61ad127208f": 1797384542.2173948,
 "news:2c3fdbe5e2faf55d": 1797074421.015719,
 "news:2d7fe6a0d88dcde3": 1798039840.8239594,
@@ -116,7 +114,6 @@
 "news:59f23f14666c51ce": 1797987813.1966054,
 "news:5aea84e3e010ad46": 1797658538.3805482,
 "news:5afc9a86bfa8c087": 1797473004.9211473,
-"news:5b04a86a058401d9": 1796638546.3084433,
 "news:5b0c91011ff398c1": 1798404903.6222708,
 "news:5b92a3e8db1734d5": 1797696103.9916186,
 "news:5c01a40f2af2d4d1": 1796767235.4861546,
@@ -258,7 +255,6 @@
 "news:e8c24e37c4071fd0": 1798146084.247399,
 "news:e9e4d6e86e041cdc": 1798100348.305554,
 "news:ea77032b5088ce58": 1796962169.5871239,
-"news:eb02144a07802ebc": 1796638550.8804498,
 "news:ec79a6e10968f241": 1798248544.4432254,
 "news:ef6f2be362facab5": 1797804478.043782,
 "news:f515df945e993e97": 1798039835.5657575,
@@ -434,7 +430,6 @@
 "news:t:no doubt iraola insists szoboszlai still has a place in liverpools midfield": 1798215294.714275,
 "news:t:no protests but no win  man utd continue with baby steps": 1796799477.8904998,
 "news:t:nonnegotiable  frank rules out january palace exit for mateta": 1796962169.5871284,
-"news:t:norwich boss clement to take medical leave from club": 1796638549.2136502,
 "news:t:notts county hold off guiseley fightback to reach fa cup third round": 1796687822.7949917,
 "news:t:one rushed and one overturned  aston villas red card chaos": 1797922555.2757895,
 "news:t:panathinaikos v brighton ajax v getafe conference league league phase finale  li": 1797538664.584245,
@@ -486,10 +481,8 @@
 "news:t:the 100 best male footballers in the world 2026": 1798100348.3055568,
 "news:t:the english coaches set to battle the lionesses in brazil": 1797235669.7094872,
 "news:t:the future is now breaking down netflixs 31bn world cup swoop": 1797626683.0112643,
-"news:t:the no pros  the efl managers bucking the trend": 1796638547.7253678,
 "news:t:the reasons behind liverpools curious running stats": 1798271098.3313344,
 "news:t:the spurs player who returned four months after brain surgery": 1797496981.8859584,
-"news:t:the young lionesses with a point to prove before brazil 2027": 1796638550.8804524,
 "news:t:thief of our own wallets again  reedijk bemoans hibs collapse": 1797752229.8477778,
 "news:t:tony popovic steps down to leave fa scrambling to find new socceroos coach": 1798418125.9318893,
 "news:t:totally obsessed fabregas tipped for top as coach": 1798443848.099379,
@@ -522,7 +515,6 @@
 "news:t:who will be footballs winners and losers in 2027 bbc sport predictions": 1798162314.7887757,
 "news:t:why arsenal  man city enter playoffs without fear": 1797473009.6547585,
 "news:t:why spurs should have been given a penalty in liverpool loss": 1797730823.9874005,
-"news:t:womens world cup 2027 power rankings spain lead the way usa wobble": 1796638546.3084483,
 "news:t:xabi alonso will not offer alejandro garnacho a way back from aston villa": 1797839234.839771,
 "news:t:you have to think to change something  maresca on donnarumma error": 1798337853.3766928
 },
@@ -858,6 +850,7 @@
 "weekly": {
 "2026-W50": 1796649122.2640114,
 "2026-W51": 1797274916.5179377,
-"2026-W52": 1797848846.0405486
+"2026-W52": 1797848846.0405486,
+"2026-W53": 1798456668.4016109
 }
 }
