@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-12-07": 1796644614.78791,
 "2026-12-08": 1796736949.487529,
 "2026-12-09": 1796829596.292282,
 "2026-12-10": 1796922544.4192,
@@ -23,10 +22,12 @@
 },
 "news": {},
 "news_v2": {
+"news:00480c631f2864b3": 1798482841.2296016,
 "news:01412744437fde5b": 1797131233.2358456,
 "news:03140fc3d6e02c60": 1796799479.297117,
 "news:0356c3f5c99625e9": 1797521857.923198,
 "news:03c67da72aa8fde9": 1798325757.5954967,
+"news:05f31c0d7392743f": 1798482842.888043,
 "news:07b26eabe186a9b2": 1798146087.5399363,
 "news:0aa8b6a93d4fbe40": 1796854442.174467,
 "news:0ac19e56532fbc1c": 1797775477.5406768,
@@ -193,6 +194,7 @@
 "news:9beb6cf080d88cd0": 1796725171.9504414,
 "news:9e18262ea91cf8ed": 1797074422.5284472,
 "news:9ef6dca0990796de": 1797874540.6708431,
+"news:a0501bb67a58d812": 1798482839.7441535,
 "news:a06c03cf11692ebd": 1798076429.456133,
 "news:a1773b99dd1389fa": 1797987817.5634186,
 "news:a1e2eea379ae1841": 1797658541.0995233,
@@ -212,6 +214,7 @@
 "news:b5b1292d05eb48a0": 1797496983.3164418,
 "news:b63c20cf5d0c668a": 1797804481.3416226,
 "news:b6e6210528cf8f0a": 1798011475.398868,
+"news:b72b0bd18fd7a120": 1798482844.5268016,
 "news:b73a8c1001b9e44c": 1797696097.6162663,
 "news:b828b87f27d66536": 1797638812.113096,
 "news:ba7e1d7e3bbbde51": 1798059876.0444791,
@@ -366,11 +369,13 @@
 "news:t:i prefer to lose than be dishonest de zerbi claims spurs will not playact for pe": 1797987816.1226423,
 "news:t:i wont be a grinch  will struggling sides be able to enjoy christmas": 1798039839.0011008,
 "news:t:ill never stop trying eric dier on playing for england harry kane and his future": 1796899058.9464228,
+"news:t:in the us the 2026 world cup already feels like little more than a moment in tim": 1798482844.5268047,
 "news:t:inter v arsenal leuven v chelsea and more womens champions league  live": 1797456641.0711858,
 "news:t:inter weigh up donnarumma move  mondays gossip": 1798404906.8488297,
 "news:t:intercontinental cup masks real game played by footballs powerbrokers in doha": 1797456635.4893317,
 "news:t:ipswich close to appointing england assistant barry": 1797972080.7071977,
 "news:t:ipswich end fourmatch losing streak with goalless draw against brentford": 1798325756.090649,
+"news:t:ipswich in advanced talks with carlos corbern over becoming head coach": 1798482842.888046,
 "news:t:ipswich sack manager oneil after just six months": 1797816529.0474522,
 "news:t:is fernandezpardo the solution for newcastles striker problem": 1797131234.709097,
 "news:t:is lewispotter forcing his way into england contention": 1797131233.2358491,
@@ -399,6 +404,7 @@
 "news:t:man utd push for january nunez deal  thursdays gossip": 1798076426.324218,
 "news:t:man utd target defender simakan  fridays gossip": 1797566343.129878,
 "news:t:man utd target schlotterbeck move  thursdays gossip": 1797456636.9321077,
+"news:t:man utd transfer stance could open door to amad exit": 1798482839.744158,
 "news:t:man utds january signings need mentality for a relegation battle": 1797752232.796639,
 "news:t:manchester city v hull leeds v fulham premier league efl and more  live": 1797696103.9916215,
 "news:t:manchester citys appeal hearing all finished with verdict expected in january": 1797897849.2438312,
@@ -458,6 +464,7 @@
 "news:t:ruiz leaves brighton after only four months": 1797987817.5634212,
 "news:t:russell hoult goalkeeper and hero of west broms great escape dies aged 54": 1798076429.4561365,
 "news:t:san siro day out turns into nightmare but sunderland still growing": 1796962171.5764697,
+"news:t:scoring 1000 goals would top winning ballon dor  ronaldo": 1798482841.2296054,
 "news:t:scotland forward davidson to join tottenham": 1797950972.914112,
 "news:t:scottish roundup altena freekick takes edinburgh derby spoils as hearts beat hib": 1798388912.1254473,
 "news:t:shaw helps see off austria vienna but manchester city must settle for wcl playof": 1797473006.421936,
@@ -528,7 +535,6 @@
 "560702": 1798275392.820107,
 "560704": 1798452708.1730778,
 "560707": 1798363009.0327783,
-"564771": 1796644614.7879038,
 "564787": 1797179449.1052418,
 "564796": 1797845294.447634,
 "567384": 1798016377.462105,
@@ -537,7 +543,6 @@
 "575419": 1796829596.2922714
 },
 "qotd": {
-"2026-12-07": 1796644619.3330207,
 "2026-12-08": 1796736954.119723,
 "2026-12-09": 1796829603.119358,
 "2026-12-10": 1796922549.1961927,
@@ -573,7 +578,6 @@
 5
 ],
 "quiz": {
-"2026-12-07": 1796644617.7258925,
 "2026-12-08": 1796736952.590429,
 "2026-12-09": 1796829599.1295774,
 "2026-12-10": 1796922547.7264137,
@@ -848,7 +852,6 @@
 "2026-12-25": 1798221453.813235
 },
 "weekly": {
-"2026-W50": 1796649122.2640114,
 "2026-W51": 1797274916.5179377,
 "2026-W52": 1797848846.0405486,
 "2026-W53": 1798456668.4016109
