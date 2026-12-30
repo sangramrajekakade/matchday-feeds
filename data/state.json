@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-12-09": 1796829596.292282,
 "2026-12-10": 1796922544.4192,
 "2026-12-12": 1797014045.6692069,
 "2026-12-13": 1797179449.1052473,
@@ -135,6 +134,7 @@
 "news:6593a1a89a15ceff": 1798296084.8158395,
 "news:65b06268d1c9222d": 1797589631.2003756,
 "news:671ba821ef687cfa": 1797897850.7339563,
+"news:68643a3024d6fe8e": 1798657422.5735953,
 "news:68ccf21cd74a7810": 1797496981.885954,
 "news:6ad17d8488dee463": 1798443843.1195614,
 "news:6b53d04f5a259dfe": 1797792175.7735426,
@@ -158,6 +158,7 @@
 "news:777f24cb2a5cfedc": 1798585593.9984665,
 "news:78329137e71d7be9": 1797816531.3047335,
 "news:7857fe629c8a859a": 1797922551.6017823,
+"news:79d77824e0eb66af": 1798657419.6536329,
 "news:7aa68336bc1c4e0a": 1798418121.4603343,
 "news:7d43b5eeb494d711": 1798127405.691483,
 "news:7e1becca21e8ea82": 1797425447.3373175,
@@ -186,6 +187,7 @@
 "news:8ec5df35cd13cf1c": 1797710148.32413,
 "news:8f8c8c2fbc8a8310": 1797950968.0662029,
 "news:9050a17a90291a6f": 1797611239.0014179,
+"news:916bc8cc52cdb30c": 1798657421.0934544,
 "news:91ca237be916bd79": 1796962171.5764668,
 "news:92ef1df697b2212b": 1798011478.7204807,
 "news:936d341629233069": 1797679825.9889054,
@@ -225,6 +227,7 @@
 "news:ba7e1d7e3bbbde51": 1798059876.0444791,
 "news:bce2ea015c0e37db": 1796899063.61814,
 "news:bdd269c9619ab095": 1797987811.360967,
+"news:bdf48ebe5c2c0b48": 1798657418.1984982,
 "news:be8696346dee941b": 1798127404.097114,
 "news:c10cd05e9c1bdfbe": 1797611240.4877806,
 "news:c310bf120b9b5947": 1797752232.7966373,
@@ -284,6 +287,7 @@
 "news:fdf7e8671a8983e4": 1797566341.6057558,
 "news:t:66 goals in 10 games  the most remarkable day in english football history": 1798215296.2556176,
 "news:t:a weird and chaotic premier league  low quality or harder than ever": 1797312559.7511876,
+"news:t:aaron ramsey confirmed as bristol city head coach with club in relegation fight": 1798657418.1985035,
 "news:t:aaron ramsey is bristol citys top target after impressive start to managerial ca": 1798187748.5430837,
 "news:t:alexanderarnold linked with bayern move  saturdays gossip": 1798296081.8318245,
 "news:t:aluko likely to lead ipswich in next two games": 1798566194.673459,
@@ -309,6 +313,7 @@
 "news:t:be careful what you wish for  moyes warns fans": 1798601883.1876342,
 "news:t:best referees in the galaxy  arbeloa fumes after loss": 1797710142.564935,
 "news:t:bratislava remain only winless team after defeat to shakhtar": 1796854442.1744697,
+"news:t:bristol city appoint oxfords ramsey as head coach": 1798657419.6536365,
 "news:t:bristol city hold talks with oxford boss ramsey": 1798296083.2797153,
 "news:t:buoyant boro moylan  morrison excel  parkins halfterm championship report": 1798146082.737604,
 "news:t:burnham releases list of 54 events showing dealings with manchester city": 1797023627.5809083,
@@ -339,6 +344,7 @@
 "news:t:de zerbis january dilemma as tottenham striker problems laid bare": 1797312563.3391747,
 "news:t:dead ball experts a story of life death and a football pitch in a park  barney r": 1797626680.0549576,
 "news:t:decisions were made matt turner on the dream of winning mls cup and his usmnt sn": 1797538660.9197092,
+"news:t:devine just couldnt give anymore at glens": 1798657421.0934572,
 "news:t:diaz and upamecano earn bayern win over werder bremen": 1797638812.1130989,
 "news:t:do celtic face goalkeeping conundrum for critical spell": 1797679821.6882725,
 "news:t:doku spares donnarummas blushes as man city beat newcastle": 1798325760.6046832,
@@ -430,6 +436,7 @@
 "news:t:manchester united target january move for ollie watkins in fight to avoid drop": 1797874536.7844617,
 "news:t:manchester united v nottingham forest buildup palace host arsenal  matchday live": 1798362766.198746,
 "news:t:manchester united v nottingham forest premier league  live": 1798388914.3722477,
+"news:t:manchester united v sunderland fulham v arsenal and more premier league  live": 1798657422.5735986,
 "news:t:maresca faces chelsea reunion after bitter separation": 1797074421.0157235,
 "news:t:maresca happy with donnarumma despite mistakes": 1798039835.5657625,
 "news:t:maresca has no regrets over trafford sale despite donnarummas mistakes": 1798039837.1153564,
@@ -557,11 +564,9 @@
 "564796": 1797845294.447634,
 "567384": 1798016377.462105,
 "567394": 1798538069.61078,
-"575295": 1796922544.4191942,
-"575419": 1796829596.2922714
+"575295": 1796922544.4191942
 },
 "qotd": {
-"2026-12-09": 1796829603.119358,
 "2026-12-10": 1796922549.1961927,
 "2026-12-12": 1797014050.1689465,
 "2026-12-13": 1797179453.454499,
@@ -599,7 +604,6 @@
 19
 ],
 "quiz": {
-"2026-12-09": 1796829599.1295774,
 "2026-12-10": 1796922547.7264137,
 "2026-12-12": 1797014048.7243817,
 "2026-12-13": 1797179452.031861,
@@ -668,6 +672,7 @@
 ],
 "reminder": {
 "560707": 1798312584.2411063,
+"560714": 1798657414.8218086,
 "564794": 1797775470.6049216
 },
 "result": {
