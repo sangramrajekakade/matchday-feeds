@@ -1,6 +1,5 @@
 {
 "morning": {
-"2026-12-10": 1796922544.4192,
 "2026-12-12": 1797014045.6692069,
 "2026-12-13": 1797179449.1052473,
 "2026-12-14": 1797270808.3512278,
@@ -57,6 +56,7 @@
 "news:1cfae4be6f89f1bd": 1797950972.9141088,
 "news:1d197b6652b4d6f2": 1797730827.5026743,
 "news:1d2a83daa6262354": 1798312587.3030674,
+"news:1f0a31a2cbc066af": 1798753737.5722685,
 "news:1fe3bc5d8d60cd43": 1797131237.4871683,
 "news:2141d0ee5c2f9bb0": 1798677288.922549,
 "news:218aacfc11d0b32b": 1798630457.9270341,
@@ -128,6 +128,7 @@
 "news:5e612d8a6574dc28": 1797185609.3120477,
 "news:5eb4a6403a3e2ceb": 1797972080.707195,
 "news:5f2c5bb80152db30": 1797775475.9882517,
+"news:5fa7b63ca935497d": 1798753736.0449915,
 "news:611051dcbff0fe7b": 1798059872.4913623,
 "news:62988dd32d283d33": 1797626680.0549545,
 "news:6535fede83f1bf1d": 1798296083.2797115,
@@ -207,8 +208,10 @@
 "news:a1e2eea379ae1841": 1797658541.0995233,
 "news:a2a5830333dfea52": 1798537943.896892,
 "news:a6d1116ca16038c7": 1798510192.1330633,
+"news:a70cf9a53fbeedf2": 1798753732.680528,
 "news:a70d9e575d686b0d": 1798215296.255614,
 "news:a765c13a0f847914": 1797874543.0637555,
+"news:a94d4e32cdae2731": 1798753734.524796,
 "news:aac40ee2ea1ae274": 1797551157.4654396,
 "news:abccc233f91dd12d": 1798601883.1876314,
 "news:acc6ede06e8555be": 1797425445.8063903,
@@ -309,6 +312,7 @@
 "news:t:arsenal back in for vinicius jr  fridays gossip": 1798146087.5399392,
 "news:t:arsenal eye winger nusa as arteta bids to boost attack": 1797804479.4618099,
 "news:t:arsenal must use special talent dowman  arteta": 1798585595.54514,
+"news:t:arsenal to rival chelsea for scott  fridays gossip": 1798753736.0449948,
 "news:t:arsenal top spurs 15th again  how a 2026 premier league table would look": 1798702932.5938673,
 "news:t:as mls champions the vancouver whitecaps proved to be a juggernaut of depth": 1797696099.2035372,
 "news:t:aston villa 20 leeds united premier league  live reaction": 1798296084.8158429,
@@ -318,6 +322,7 @@
 "news:t:bayern confident of ngumoha deal  mondays gossip": 1797804476.5900452,
 "news:t:be careful what you wish for  moyes warns fans": 1798601883.1876342,
 "news:t:best referees in the galaxy  arbeloa fumes after loss": 1797710142.564935,
+"news:t:black football pioneer stacey dies aged 82": 1798753732.6805322,
 "news:t:bristol city appoint oxfords ramsey as head coach": 1798657419.6536365,
 "news:t:bristol city hold talks with oxford boss ramsey": 1798296083.2797153,
 "news:t:buoyant boro moylan  morrison excel  parkins halfterm championship report": 1798146082.737604,
@@ -369,8 +374,10 @@
 "news:t:european football lazio tighten grip on top spot in serie a after thrashing fros": 1797638813.6253247,
 "news:t:european football mbapp scores twice in real madrid win napoli draw piles pressu": 1797816532.913073,
 "news:t:eustace wants openness and honesty around derby takeover": 1797611237.4179242,
+"news:t:everton bid 29m to trigger roberto fernndezs buyout clause at espanyol": 1798753737.5722716,
 "news:t:everton left to rue missed chances in goalless draw against man city": 1798585598.8807,
 "news:t:everton owners at heart of crisis  but moyes must also take blame": 1798510188.6882632,
+"news:t:everton to open talks with espanyol striker fernandez": 1798753734.5247993,
 "news:t:evertons hikaru kitagawa out of hospital after neck injury scare in wsl": 1797804481.3416255,
 "news:t:farke signs new leeds deal until 2029": 1798732747.4659648,
 "news:t:fifa said ni players needed british passport in 2006": 1798630459.3736532,
@@ -573,11 +580,9 @@
 "564787": 1797179449.1052418,
 "564796": 1797845294.447634,
 "567384": 1798016377.462105,
-"567394": 1798538069.61078,
-"575295": 1796922544.4191942
+"567394": 1798538069.61078
 },
 "qotd": {
-"2026-12-10": 1796922549.1961927,
 "2026-12-12": 1797014050.1689465,
 "2026-12-13": 1797179453.454499,
 "2026-12-14": 1797270813.0157633,
@@ -616,7 +621,6 @@
 13
 ],
 "quiz": {
-"2026-12-10": 1796922547.7264137,
 "2026-12-12": 1797014048.7243817,
 "2026-12-13": 1797179452.031861,
 "2026-12-14": 1797270811.2685053,
