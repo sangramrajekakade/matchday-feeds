@@ -18,7 +18,8 @@
 "2026-12-28": 1798452708.1730845,
 "2026-12-29": 1798538069.610786,
 "2026-12-30": 1798623860.933636,
-"2026-12-31": 1798710327.46039
+"2026-12-31": 1798710327.46039,
+"2027-01-01": 1798797842.546572
 },
 "news": {},
 "news_v2": {
@@ -178,14 +179,12 @@
 "news:844300f7d07b3e73": 1797496985.4150834,
 "news:8473271341ef112a": 1797538664.5842423,
 "news:84e65e59260bbafe": 1797874538.701152,
-"news:8536df8e9f805327": 1796962174.7668076,
 "news:85b62fb84bbc724f": 1797679821.6882682,
 "news:85d347c2af9d3452": 1797816532.9130704,
 "news:86c5e797f7c8611f": 1797972077.8278732,
 "news:871e9dc4fded5d06": 1798146085.982535,
 "news:87a0d4a26f97a905": 1798418124.3605967,
 "news:87a427d82673c297": 1797897853.5802093,
-"news:8a36c7d68bb99cdd": 1796962173.2332084,
 "news:8bceb092e46cb9f4": 1797473008.0004883,
 "news:8e2f015ab36e5764": 1797720442.4260454,
 "news:8ec5df35cd13cf1c": 1797710148.32413,
@@ -193,7 +192,6 @@
 "news:8fbe864ad80b7808": 1798702934.340266,
 "news:9050a17a90291a6f": 1797611239.0014179,
 "news:916bc8cc52cdb30c": 1798657421.0934544,
-"news:91ca237be916bd79": 1796962171.5764668,
 "news:92ef1df697b2212b": 1798011478.7204807,
 "news:936d341629233069": 1797679825.9889054,
 "news:9456f5b8357bce54": 1798312592.8124213,
@@ -276,7 +274,6 @@
 "news:e7cdaa46182cc805": 1798677293.8894553,
 "news:e8c24e37c4071fd0": 1798146084.247399,
 "news:e9e4d6e86e041cdc": 1798100348.305554,
-"news:ea77032b5088ce58": 1796962169.5871239,
 "news:ec79a6e10968f241": 1798248544.4432254,
 "news:ed204f265b715280": 1798601881.6174517,
 "news:eefee7a1b7f31ba9": 1798630460.8836584,
@@ -477,7 +474,6 @@
 "news:t:newcastle united announce plan to build new stadium": 1797425447.33732,
 "news:t:newcastle united v manchester city premier league  live": 1798312591.117974,
 "news:t:no doubt iraola insists szoboszlai still has a place in liverpools midfield": 1798215294.714275,
-"news:t:nonnegotiable  frank rules out january palace exit for mateta": 1796962169.5871284,
 "news:t:one rushed and one overturned  aston villas red card chaos": 1797922555.2757895,
 "news:t:panathinaikos v brighton ajax v getafe conference league league phase finale  li": 1797538664.584245,
 "news:t:passports out for farke  why leeds fans are dreaming of europe": 1798601877.9391344,
@@ -486,14 +482,12 @@
 "news:t:pochettino was once his protection now arteta is the benchmark": 1797720440.9221125,
 "news:t:police called after masked man invades bayern munichs training ground": 1797566340.000457,
 "news:t:premier league 10 talking points from the weekends action": 1797235673.1248639,
-"news:t:premier league 10 things to look out for this weekend": 1796962173.233211,
 "news:t:premier league cult heroes  tell us your stories": 1798100343.1779985,
 "news:t:premier league news arteta wary of rushing saka iraola admits not easy without v": 1798059876.044482,
 "news:t:premier league news pochettino denies united must spend big and backs rashford": 1797638815.5078201,
 "news:t:premier league news pochettino trying to avoid the table iraola wants better fin": 1798566190.2337558,
 "news:t:premier league team news predicted lineups for the weekend action": 1797626678.46972,
 "news:t:prince william claims premier league financial rules are not fit for purpose": 1797384540.3095458,
-"news:t:professional footballers face double the risk of motor neurone disease": 1796962174.7668104,
 "news:t:psg rival arsenal for nusa  tuesdays gossip": 1797312561.6976376,
 "news:t:rangers deeply concerned over rommens penalty denial": 1797679823.1432917,
 "news:t:rangers neil out for two months after operation": 1797521859.5085711,
@@ -506,7 +500,6 @@
 "news:t:ronaldo scores 992nd goal as alnassr win super cup": 1798059874.0036268,
 "news:t:ruiz leaves brighton after only four months": 1797987817.5634212,
 "news:t:russell hoult goalkeeper and hero of west broms great escape dies aged 54": 1798076429.4561365,
-"news:t:san siro day out turns into nightmare but sunderland still growing": 1796962171.5764697,
 "news:t:scoring 1000 goals would top winning ballon dor  ronaldo": 1798482841.2296054,
 "news:t:scotland forward davidson to join tottenham": 1797950972.914112,
 "news:t:scottish roundup altena freekick takes edinburgh derby spoils as hearts beat hib": 1798388912.1254473,
@@ -585,6 +578,7 @@
 "560707": 1798363009.0327783,
 "560714": 1798710327.460384,
 "560719": 1798623860.9336283,
+"562059": 1798797842.5465665,
 "564787": 1797179449.1052418,
 "564796": 1797845294.447634,
 "567384": 1798016377.462105,
@@ -609,7 +603,8 @@
 "2026-12-28": 1798452712.6754997,
 "2026-12-29": 1798538073.9967253,
 "2026-12-30": 1798623865.0919287,
-"2026-12-31": 1798710331.63955
+"2026-12-31": 1798710331.63955,
+"2027-01-01": 1798797846.716287
 },
 "qotd_used": [
 20,
@@ -626,7 +621,8 @@
 5,
 0,
 19,
-13
+13,
+23
 ],
 "quiz": {
 "2026-12-12": 1797014048.7243817,
@@ -647,7 +643,8 @@
 "2026-12-28": 1798452711.2814605,
 "2026-12-29": 1798538072.5179713,
 "2026-12-30": 1798623863.7389212,
-"2026-12-31": 1798710330.2197685
+"2026-12-31": 1798710330.2197685,
+"2027-01-01": 1798797845.34841
 },
 "quiz_used": [
 48,
@@ -694,7 +691,8 @@
 22,
 49,
 56,
-13
+13,
+38
 ],
 "reminder": {
 "560707": 1798312584.2411063,
